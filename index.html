@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mama — The Family Restaurant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">MAMA</div>
+        <div>
+          <div style="font-weight:600">Mama — The Family Restaurant</div>
+          <div style="font-size:13px;color:#666">Bhopal · Since 2018</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="reservation.html" class="btn">Book a Table</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Regional recipes, home-style warmth</h1>
+        <p style="color:#444">From creamy North Indian gravies to tangy South Indian breakfasts and spicy Indo-Chinese — Mama brings home-style cooking to your table in Bhopal.</p>
+        <div class="cta-row">
+          <a class="btn" href="reservation.html">Book a Table</a>
+          <a style="padding:10px 14px;border-radius:10px;background:#fff;border:1px solid #eee;text-decoration:none;" href="menu.html">Explore Menu</a>
+        </div>
+
+        <div class="section">
+          <h3 style="margin:0 0 8px;">Signature Dishes</h3>
+          <div class="menu-grid">
+            <div class="menu-item"><h4>Paneer Masala</h4><div>₹220 · North Indian</div></div>
+            <div class="menu-item"><h4>Masala Dosa</h4><div>₹120 · South Indian</div></div>
+            <div class="menu-item"><h4>Schezuan Noodles</h4><div>₹180 · Indo-Chinese</div></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="assets/images/mama_day.png" alt="Mama daytime" style="width:100%;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.06)">
+      </div>
+    </section>
+
+    <section class="section gallery card">
+      <h2 style="margin-top:0">Gallery — Moments & Flavors</h2>
+      <p style="color:#555;margin-top:4px;">Click any image to enlarge. Featuring our rooftop, family moments, and signature dishes.</p>
+      <div class="gallery-grid" style="margin-top:12px;">
+        <!-- user images -->
+        <div class="gallery-item"><a href="assets/images/mama_night.png"><img src="assets/images/mama_night.png" alt="Night view of Mama"></a><div class="caption">Rooftop at night</div></div>
+        <div class="gallery-item"><a href="assets/images/mama_day.png"><img src="assets/images/mama_day.png" alt="Day view of Mama"></a><div class="caption">Front entrance (day)</div></div>
+        <!-- unsplash images -->
+        <div class="gallery-item"><a href="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80" alt="Thali"></a><div class="caption">Family Thali</div></div>
+        <div class="gallery-item"><a href="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=1200&q=80"><img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=1200&q=80" alt="Dosa"></a><div class="caption">South Indian delights</div></div>
+        <div class="gallery-item"><a href="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Noodles"></a><div class="caption">Indo-Chinese favorites</div></div>
+        <div class="gallery-item"><a href="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80" alt="Interior"></a><div class="caption">Cozy dining</div></div>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h3 style="margin-top:0">Events & Community</h3>
+      <p style="color:#555">Monthly themed food festivals, weekend brunches, and interactive cooking demos — join our table for celebrations.</p>
+      <div style="margin-top:8px;" class="testimonials">
+        <div class="testimonial"><strong>“Great food, feels like home.”</strong><div style="color:#666;font-size:13px;margin-top:6px;">— Local Foodie</div></div>
+        <div class="testimonial"><strong>“Perfect place for family dinners.”</strong><div style="color:#666;font-size:13px;margin-top:6px;">— Priya K.</div></div>
+        <div class="testimonial"><strong>“Lovely rooftop ambience.”</strong><div style="color:#666;font-size:13px;margin-top:6px;">— Ravi M.</div></div>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h3 style="margin-top:0">Quick Contact</h3>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+        <div style="flex:1;min-width:240px;">
+          <form class="simulate-submit">
+            <label style="font-size:13px">Name<input name="name" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #eee"></label>
+            <label style="font-size:13px;margin-top:8px;display:block">Phone<input name="phone" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #eee"></label>
+            <button style="margin-top:8px" class="btn">Send Enquiry</button>
+          </form>
+        </div>
+        <div style="flex:1;min-width:200px;">
+          <div style="font-size:14px;color:#444"><strong>Address</strong><div style="color:#666;font-size:13px;margin-top:6px">Near [Landmark], Bhopal</div></div>
+          <div style="margin-top:8px"><strong>Hours</strong><div style="color:#666;font-size:13px;margin-top:6px">8:00 AM — 11:00 PM (Daily)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="lightbox"><img src="" alt="enlarged"/></div>
+
+    <footer class="footer">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;">
+        <div>© 2018–2025 Mama — The Family Restaurant · Bhopal</div>
+        <div style="display:flex;gap:12px;align-items:center;"><a href="contact.html">Contact</a><a href="reservation.html" class="btn" style="text-decoration:none">Book a Table</a></div>
+      </div>
+    </footer>
+  </div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

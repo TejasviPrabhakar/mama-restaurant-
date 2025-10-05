@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Reserve — Mama</title><link rel="stylesheet" href="assets/css/styles.css" /></head>
+<body>
+  <div class="container">
+    <header class="header"><div class="brand"><div class="logo">MAMA</div><div><div style="font-weight:600">Mama — The Family Restaurant</div><div style="font-size:13px;color:#666">Reserve</div></div></div><nav class="nav"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+
+    <main class="section card">
+      <h2 style="margin-top:0">Reserve a Table</h2>
+      <form class="simulate-submit">
+        <label style="display:block">Name<input name="name" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #eee"></label>
+        <label style="display:block;margin-top:8px">Phone<input name="phone" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #eee"></label>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <input name="date" type="date" required style="flex:1;padding:8px;border-radius:8px;border:1px solid #eee">
+          <input name="time" type="time" required style="flex:1;padding:8px;border-radius:8px;border:1px solid #eee">
+        </div>
+        <label style="display:block;margin-top:8px">Guests<input name="guests" type="number" min="1" value="2" style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #eee"></label>
+        <button class="btn" style="margin-top:8px">Request Reservation</button>
+      </form>
+      <p style="color:#666;margin-top:8px">Note: This is a demo form and does not send real emails.</p>
+    </main>
+
+    <footer class="footer">© 2018–2025 Mama — The Family Restaurant</footer>
+  </div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
